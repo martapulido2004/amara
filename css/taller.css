@@ -445,7 +445,7 @@ h3 { margin: 0; font-size: 1.8rem; line-height: 1.05; }
 }
 
 .kits-showcase .product-card:nth-child(3)::before {
-  background: transparent;
+  background: var(--brand-rosa-claro);
   color: var(--brand-fucsia);
   content: "fluye";
   transform: rotate(6deg);
